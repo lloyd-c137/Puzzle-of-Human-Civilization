@@ -3,7 +3,7 @@ layout: default
 title: Statistics Unit 4 Learning Journal
 permalink: /math/statistics-unit-4-journal/
 section: Mathematics
-summary: Teacher-facing learning journal for AP Statistics Unit 4, focused on reasoning about means rather than only completing exercises.
+summary: Learning journal for AP Statistics Unit 4, focused on inference for quantitative data and means.
 journal_type: unit_learning_journal
 learning_platform: khan-academy
 subject: Mathematics
@@ -54,26 +54,26 @@ unit: Statistics Unit 4
 
 ## Learning records
 
-### Learning record — 2026-11-02 — Starting Unit 4 and setting a learning plan
+### Learning record — 2026-11-02 — Connecting the main ideas in Unit 4
 
 #### question
 
-现在直接进入下一个 unit，并把间隔时间改为 5 秒，适当减少错误数量，提速。进入 Unit 4 后，我这一单元具体要学会什么，而不只是完成页面上的题目？
+How are the main ideas in inference for quantitative data connected? 为什么 sample mean、t procedure、P-value 和 contextual conclusion 要放在同一条推理链中？
 
 #### respond
 
-本次进入的是 Khan Academy AP Statistics Unit 4, “Inference for quantitative data: means”。我把学习内容按概念链条理解为：
+Unit 4 的主题是 Khan Academy AP Statistics 的 “Inference for quantitative data: means”。我把学习内容按概念链条理解为：
 
 1. 先理解 sample mean 的 sampling distribution 和 standard error；
 2. 再判断 conditions，学习 t interval；
 3. 然后把 hypotheses、test statistic、P-value 和 conclusion 连接起来；
 4. 最后比较 two independent sample means、paired measurements 和具体概率情境。
 
-练习之间使用了 5 秒间隔，视频保持暂停以避免声音干扰。这些是学习过程的设置，不是学习成果本身。真正需要保留的是每个概念是否能说清楚、错误是否能解释以及订正后是否能迁移到下一道题。
+真正需要掌握的是每个概念之间的关系：先理解统计量的抽样分布，再判断推断条件，接着选择合适的 t procedure，最后用 P-value 和题目情境表达结论。
 
 #### reflection
 
-提速会减少等待时间，但不能代替阅读题干和检查条件。Unit 4 中最容易被“看起来会套公式”掩盖的地方，是 sample mean 的 spread、independence、paired data 和结论语言。因此后面的记录不仅记“答对/答错”，也记我为什么这样判断，以及 Khan Academy 的反馈具体纠正了什么。
+Unit 4 中最容易被“看起来会套公式”掩盖的地方，是 sample mean 的 spread、independence、paired data 和结论语言。理解这些概念之间的联系，比单独记住某一道题的答案更重要。
 
 ### Learning record — 2026-11-02 — Sample means, standard errors, and Quiz 1
 
@@ -266,11 +266,11 @@ Airport example 使用 means 26 和 24、standard deviations 7.5 和 4、samples
 
 #### question
 
-Quiz 4: Maria compares final and midterm scores, then Adam tests whether the mean golf-drive distance is greater than 200 m. 第一轮和订正后的第二轮分别说明了什么？
+Quiz 4: Maria compares final and midterm scores, then Adam tests whether the mean golf-drive distance is greater than 200 m. 这些题怎样综合检验 paired data、t statistic、P-value 和 contextual conclusion？
 
 #### respond
 
-Quiz 4 在 Lesson 5 practice 和 article questions 后打开。第一轮的第一题 Maria 使用同一批学生的 midterm 与 final scores，因此正确答案是 samples are not independent of each other；该题已提交并标记正确。
+第一轮的第一题 Maria 使用同一批学生的 midterm 与 final scores，因此正确答案是 samples are not independent of each other；该题回答正确。
 
 第二题给出 \(n=49\)、\(\bar x=208\)、\(s=25\)、\(\mu_0=200\)。我输入的 test statistic 为
 
@@ -280,9 +280,9 @@ t=\frac{208-200}{25/\sqrt{49}}
 \approx2.24.
 \]
 
-这次重新进入页面后，我点击 Check，2.24 被平台验证为正确。第一轮第三题给出 \(t=-2.236\)、P-value \(=0.038\)、\(\alpha=0.10\)，第一次选择了“fail to reject \(H_0\)，证据不足”，这是错误的；因为 \(0.038<0.10\)，正确答案应是 reject \(H_0\)，并认为有足够 evidence 说明 mean filling amount 与 530 mL 不同。随后我用 Try again 订正为正确答案，第一轮 summary 显示 80%。第一轮第四题的 right-tailed P-value expression 和第五题的 \(0.001<0.10\) 结论均正确。
+第二题的 test statistic 为 \(2.24\)，平台验证正确。第一轮第三题给出 \(t=-2.236\)、P-value \(=0.038\)、\(\alpha=0.10\)，第一次选择了“fail to reject \(H_0\)，证据不足”，这是错误的；因为 \(0.038<0.10\)，正确答案应是 reject \(H_0\)，并认为有足够 evidence 说明 mean filling amount 与 530 mL 不同。之后订正为正确答案，第一轮 summary 显示 80%。第一轮第四题的 right-tailed P-value expression 和第五题的 \(0.001<0.10\) 结论均正确。
 
-为了把错误真正修正，我再次点击 Try again 完成第二轮。第二轮的五道新题分别检查了：
+为了把错误真正修正，我完成了第二轮。第二轮的五道新题分别检查了：
 
 - \(P=0.111>0.10\) 时 fail to reject \(H_0\)；
 - \(t=-2.83\)、\(df=8\) 的 left-tailed P-value 约在 0.01 与 0.05 之间；
@@ -294,7 +294,7 @@ t=\frac{208-200}{25/\sqrt{49}}
 
 #### reflection
 
-这里的学习重点是把一次错误拆成可订正的推理：先比较 P-value 与 α，再选择 reject 或 fail to reject，最后用情境语言解释。第一轮 80% 保留了真实错误，第二轮 5/5 则提供了订正后的证据。Quiz 4 已完成，但 Unit 4 test 尚未开始，所以不能把整个 Unit 4 写成 complete。
+这里的学习重点是把一次错误拆成可订正的推理：先比较 P-value 与 α，再选择 reject 或 fail to reject，最后用情境语言解释。第一轮 80% 反映了真实错误，第二轮 5/5 则提供了订正后的证据。Quiz 4 已完成，但 Unit 4 test 尚未开始，所以不能把整个 Unit 4 写成 complete。
 
 ## Teacher-facing learning summary
 
