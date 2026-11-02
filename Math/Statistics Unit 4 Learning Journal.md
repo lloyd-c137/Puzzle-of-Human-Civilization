@@ -27,7 +27,7 @@ unit: Statistics Unit 4
 | Connect hypotheses, statistic, P-value, and conclusion. | 写出 \(H_0\)、\(H_a\)，计算 \(t=(\bar x-\mu_0)/(s/\sqrt n)\)，并完成相关练习和 Quiz 3 5/5。 | 计算链条基本连贯；需要继续加强用情境语言表达结论。 |
 | Distinguish independent samples from paired measurements. | 同一学生的前后测量识别为 paired；地点 A/B 题中用 10% condition 找到真正出错的样本。 | 能识别典型配对情境；仍需避免用过于宽泛的选项替代具体条件判断。 |
 | Transfer the model to a probability question. | Airport example 中算出 difference 的 center 为 2、standard deviation 约为 0.85，并完成 4 个 airport questions 与 1 个 university question。 | 能把文字不等式翻译成 \(\bar X_A-\bar X_B\) 的概率事件。 |
-| Monitor the boundary between evidence and assumption. | 如实记录 Quiz 4 第二题只输入了 2.24、尚未点击 Check；没有把它写成已完成。 | 仍需提交并验证 Quiz 4，再决定 Unit 4 是否可以视为完成。 |
+| Monitor the boundary between evidence and assumption. | 区分“算出答案”“平台反馈正确”和“整份 quiz 完成”；Quiz 4 第一轮出现一次错误，第二轮重新作答后为 5/5。 | Quiz 4 已完成并验证为 100%；Unit 4 test 仍未开始。 |
 
 ## Progress dashboard
 
@@ -38,7 +38,7 @@ unit: Statistics Unit 4
 | One-sample t tests | hypotheses、conditions、t statistic、P-value、conclusion 练习均完成 4/4；Quiz 3 5/5。 | 对 left-tailed、right-tailed、two-sided 情境各写一次 contextual conclusion。 |
 | Differences of two sample means | difference 的练习 4/4 加 bonus；airport article questions 正确。 | 继续检查 subtraction order，并把 variance addition 与 mean subtraction 分开。 |
 | Paired measurements and independence | 成功识别 before/after 为 paired；地点 A 的 10% condition 经过错误后订正。 | 先计算每个 sample fraction，再判断能否假设 independence。 |
-| Quiz 4 and Unit 4 test | Quiz 4 已开始；Q1 正确，Q2 输入 2.24 但没有提交；Unit 4 test 尚未开始。 | 提交并验证 Q2，继续完成 quiz；完成前不宣称本单元完全掌握。 |
+| Quiz 4 and Unit 4 test | Quiz 4 第一轮 80%，第三题订正后完成；第二轮新的 5 题全部正确，summary 显示 5/5 correct、100%。 | 保留第一轮错误的原因；继续 Unit 4 test 前的 two-sample inference lessons。 |
 
 ## Key knowledge and vocabulary
 
@@ -264,15 +264,15 @@ Airport example 使用 means 26 和 24、standard deviations 7.5 和 4、samples
 
 这组题不只是 calculator practice，首先要把自然语言变成正确的 random variable 和 inequality。若把 A/B 顺序写反，最后的 tail 会完全不同。因此我的步骤是先写差值、再写 center 和 standard error、最后才查看 normal tail。这样可以把计算结果和题目语义连接起来。
 
-### Learning record — 2026-11-02 — Quiz 4 began but was not completed in this record
+### Learning record — 2026-11-02 — Quiz 4 first attempt, correction, and second attempt
 
 #### question
 
-Quiz 4: Maria compares final and midterm scores, then Adam tests whether the mean golf-drive distance is greater than 200 m. 我目前真正完成和验证了哪些部分？
+Quiz 4: Maria compares final and midterm scores, then Adam tests whether the mean golf-drive distance is greater than 200 m. 第一轮和订正后的第二轮分别说明了什么？
 
 #### respond
 
-Quiz 4 在 Lesson 5 practice 和 article questions 后打开。第一题 Maria 使用同一批学生的 midterm 与 final scores，因此正确答案是 samples are not independent of each other；该题已提交并标记正确。
+Quiz 4 在 Lesson 5 practice 和 article questions 后打开。第一轮的第一题 Maria 使用同一批学生的 midterm 与 final scores，因此正确答案是 samples are not independent of each other；该题已提交并标记正确。
 
 第二题给出 \(n=49\)、\(\bar x=208\)、\(s=25\)、\(\mu_0=200\)。我输入的 test statistic 为
 
@@ -282,11 +282,21 @@ t=\frac{208-200}{25/\sqrt{49}}
 \approx2.24.
 \]
 
-但是我在 journal 记录前没有点击 Check，所以 2.24 只是已输入的答案，不是 Khan Academy 已验证的正确答案。Quiz 4 尚未完成，Unit 4 test 也尚未开始。
+这次重新进入页面后，我点击 Check，2.24 被平台验证为正确。第一轮第三题给出 \(t=-2.236\)、P-value \(=0.038\)、\(\alpha=0.10\)，第一次选择了“fail to reject \(H_0\)，证据不足”，这是错误的；因为 \(0.038<0.10\)，正确答案应是 reject \(H_0\)，并认为有足够 evidence 说明 mean filling amount 与 530 mL 不同。随后我用 Try again 订正为正确答案，第一轮 summary 显示 80%。第一轮第四题的 right-tailed P-value expression 和第五题的 \(0.001<0.10\) 结论均正确。
+
+为了把错误真正修正，我再次点击 Try again 完成第二轮。第二轮的五道新题分别检查了：
+
+- \(P=0.111>0.10\) 时 fail to reject \(H_0\)；
+- \(t=-2.83\)、\(df=8\) 的 left-tailed P-value 约在 0.01 与 0.05 之间；
+- independent sample means 的 difference 使用 \(2\) 作为 center，并将 \(7^2/100\) 与 \(6^2/150\) 相加；
+- one-sample t statistic 使用 \((242-250)/(12/\sqrt{24})\)；
+- two-sided \(t=2.75\)、\(df=5\) 的 P-value 约为 0.04。
+
+第二轮 summary 明确显示 5/5 correct、100%。Unit 4 test 尚未开始。
 
 #### reflection
 
-这里需要明确区分“我算出了一个看起来合理的数”和“平台已经反馈该答案正确”。这个边界对学习记录很重要，因为老师需要知道哪些内容已经有 evidence，哪些只是下一步计划。接下来应提交并验证第二题，再继续 Quiz 4；在此之前不把 Unit 4 写成 complete。
+这里的学习重点是把一次错误拆成可订正的推理：先比较 P-value 与 α，再选择 reject 或 fail to reject，最后用情境语言解释。第一轮 80% 保留了真实错误，第二轮 5/5 则提供了订正后的证据。Quiz 4 已完成，但 Unit 4 test 尚未开始，所以不能把整个 Unit 4 写成 complete。
 
 ## Teacher-facing learning summary
 
@@ -300,11 +310,11 @@ t=\frac{208-200}{25/\sqrt{49}}
 
 ### What the evidence shows
 
-Lesson 1 的 exercises 4/4 和 Quiz 1 5/5，Lesson 2 的练习 4/4 以及 Quiz 2 从 4/5 订正到 5/5，Lesson 3 的 exercises 4/4 和 Quiz 3 5/5，Lesson 4 的 statistic、P-value、conclusion exercises 各 4/4，Lesson 5 的 difference exercises 4/4 加 bonus。Airport article 的 four airport questions 与 one university question 也完成正确。
+Lesson 1 的 exercises 4/4 和 Quiz 1 5/5，Lesson 2 的练习 4/4 以及 Quiz 2 从 4/5 订正到 5/5，Lesson 3 的 exercises 4/4 和 Quiz 3 5/5，Lesson 4 的 statistic、P-value、conclusion exercises 各 4/4，Lesson 5 的 difference exercises 4/4 加 bonus。Airport article 的 four airport questions 与 one university question 也完成正确。Quiz 4 第一轮显示 80%，记录并订正第三题后，第二轮 summary 显示 5/5 correct、100%。
 
 ### What still needs evidence
 
-Quiz 4 只验证了第一题；第二题的 2.24 尚未点击 Check，后续题目和 Unit 4 test 尚未记录。因此当前 journal 反映的是“核心概念已有多项练习和 quiz evidence，但单元总结性验证尚未完成”，而不是完整 mastery 证明。
+Quiz 4 已通过第二轮验证为 5/5、100%。仍未完成的是 Unit 4 test，以及后续 two-sample inference lessons；因此当前 journal 反映的是“Unit 4 前半部分核心概念和 Quiz 4 已有证据”，不是整个 Unit 4 后续内容的 mastery 证明。
 
 ## Concepts to revisit
 
@@ -313,7 +323,7 @@ Quiz 4 只验证了第一题；第二题的 2.24 尚未点击 Check，后续题�
 - 写出 \(H_0\) 与 \(H_a\)，再说明为什么 conclusion 应该谈 evidence，而不是说“证明某个 hypothesis”。
 - 先判断 paired structure，再分别计算每个 sample 的 10% fraction。
 - 对 difference 先写 order，再计算 center、standard error 和 probability。
-- 提交并验证 Quiz 4，再根据真实反馈补充新的错误与订正记录。
+- 完成 Unit 4 后半部分的 two-sample t interval 和 difference-of-means inference lessons，并继续记录每次错误的具体条件。
 
 ## Mistakes and corrections
 
@@ -322,9 +332,9 @@ Quiz 4 只验证了第一题；第二题的 2.24 尚未点击 Check，后续题�
 | First Quiz 2 attempt missed one condition item. | 我能套 t interval，但没有把 randomness、independence、normal/large-sample 分开检查。 | 逐项检查 conditions；重做并核对反馈。 | First attempt 4/5；later retry displayed 5/5。 |
 | Location A/B question chose the broad paired-sample answer. | 我抓到了 independence 主题，却没有找出题目要求的具体样本。 | 计算 \(20/125=16\%\) 与 \(20/250=8\%\)；只对 location A 不能假设 independence。 | First answer marked wrong；location-A-specific correction marked correct。 |
 | Could confuse subtraction in the center with subtraction in the variance. | Difference statistic 的符号和 variance 的运算规则不是同一件事。 | Means 按顺序相减，variance terms 相加。 | Difference practice 4/4、bonus，以及 article questions verified correct。 |
-| Treated an entered quiz response as a completed answer. | 输入计算结果不等于平台反馈，也不等于 skill 已验证。 | 点击 Check 并记录实际反馈；未验证内容保留为 pending。 | Quiz 4 Q2 had 2.24 entered but remained unsubmitted。 |
+| Quiz 4 first attempt selected fail to reject when \(P=0.038<\alpha=0.10\). | 我看到了 P-value，但没有把它和 significance level 按顺序比较。 | \(P<\alpha\) 时 reject \(H_0\)，并根据 \(H_a\) 写 contextual conclusion。 | First Quiz 4 summary 80%；第三题订正后，second attempt summary 5/5 correct、100%。 |
 
 ## Next study action
 
-先完成并验证 Quiz 4 第二题，再继续剩余题目；若出现错误，记录原选项、题目考查的概念、订正理由和一个可迁移的新例子。完成 Unit 4 test 后，再更新本 journal 的 progress dashboard 和 “What still needs evidence”，避免把计划误写成已经发生的学习结果。
+继续 Unit 4 后半部分的 two-sample inference lessons，并在完成 Unit 4 test 后更新 progress dashboard 和 “What still needs evidence”。Quiz 4 的记录保留第一轮 80% 的错误诊断，同时记录第二轮 5/5、100% 的订正证据。
 
