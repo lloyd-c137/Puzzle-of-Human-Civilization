@@ -14,9 +14,7 @@ unit: Statistics Unit 4
 
 ## Unit purpose
 
-本单元的目标不是单纯增加做题数量，而是建立一条可以解释、检查和迁移的统计推断链：从抽样分布理解样本均值为什么会波动，判断何时可以使用 t procedure，构造并解释关于总体均值的 confidence interval，完成从 hypotheses、conditions、test statistic、P-value 到 contextual conclusion 的完整检验，并区分 independent samples 与 paired measurements。
-
-这份 journal 面向老师记录我的学习过程。每条记录都尽量保留四个层次：我当时在问什么、我使用了什么概念或计算、题目反馈暴露了什么误解、订正后我能否用自己的话解释。练习得分、quiz 结果和 Khan Academy 的页面反馈只作为学习证据，不被当作“做完题就完全掌握”的替代品。尚未提交或尚未验证的答案会明确标出。
+学习样本均值的抽样分布和标准误，掌握 t interval 与 t test 的使用条件，能够构造并解释总体均值的 confidence interval，完成从 hypotheses、test statistic、P-value 到 contextual conclusion 的完整推断，并区分 independent samples 与 paired measurements。
 
 ## Learning goals and evidence
 
