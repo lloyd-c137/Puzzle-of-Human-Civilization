@@ -331,8 +331,3 @@ Quiz 4 已通过第二轮验证为 5/5、100%。仍未完成的是 Unit 4 test�
 | Location A/B question chose the broad paired-sample answer. | 我抓到了 independence 主题，却没有找出题目要求的具体样本。 | 计算 \(20/125=16\%\) 与 \(20/250=8\%\)；只对 location A 不能假设 independence。 | First answer marked wrong；location-A-specific correction marked correct。 |
 | Could confuse subtraction in the center with subtraction in the variance. | Difference statistic 的符号和 variance 的运算规则不是同一件事。 | Means 按顺序相减，variance terms 相加。 | Difference practice 4/4、bonus，以及 article questions verified correct。 |
 | Quiz 4 first attempt selected fail to reject when \(P=0.038<\alpha=0.10\). | 我看到了 P-value，但没有把它和 significance level 按顺序比较。 | \(P<\alpha\) 时 reject \(H_0\)，并根据 \(H_a\) 写 contextual conclusion。 | First Quiz 4 summary 80%；第三题订正后，second attempt summary 5/5 correct、100%。 |
-
-## Next study action
-
-继续 Unit 4 后半部分的 two-sample inference lessons，并在完成 Unit 4 test 后更新 progress dashboard 和 “What still needs evidence”。Quiz 4 的记录保留第一轮 80% 的错误诊断，同时记录第二轮 5/5、100% 的订正证据。
-
