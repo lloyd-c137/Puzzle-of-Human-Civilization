@@ -1,16 +1,16 @@
 ---
 layout: default
-title: Statistics Unit 4 Learning Journal
-permalink: /math/statistics-unit-4-journal/
+title: Statistics Units 3 and 4 Learning Journal
+permalink: /math/statistics-units-3-4-journal/
 section: Mathematics
-summary: Learning journal for AP Statistics Unit 4, focused on inference for quantitative data and means.
+summary: Learning journal for AP Statistics Units 3 and 4, focused on inference for quantitative data and means.
 journal_type: unit_learning_journal
 learning_platform: khan-academy
 subject: Mathematics
-unit: Statistics Unit 4
+unit: Statistics Units 3 and 4
 ---
 
-# Statistics Unit 4 Learning Journal
+# Statistics Units 3 and 4 Learning Journal
 
 ## Unit purpose
 
