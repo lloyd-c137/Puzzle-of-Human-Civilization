@@ -26,6 +26,7 @@ subject: Mathematics
 | --- | --- | --- | --- |
 | Statistics Units 1–2 | Categorical data, two-way tables, quantitative displays, distributions, center, spread, and comparisons | 2026-08-24 | [Open Unit Journal]({{ '/math/statistics-units-1-2-journal/' | relative_url }}) |
 | Statistics Units 3, 6, and 7 | Summary statistics, collecting data, and probability | 2026-08-31 | [Open Unit Journal]({{ '/math/statistics-units-3-6-7-journal/' | relative_url }}) |
+| Statistics Unit 4 | Inference for quantitative data: means, t intervals, t tests, and differences of means | 2026-11-02 | [Open Unit Journal]({{ '/math/statistics-unit-4-journal/' | relative_url }}) |
 | Statistics Units 8 and 9 | Random variables, probability distributions, and sampling distributions | 2026-09-07 | [Open Unit Journal]({{ '/math/statistics-units-8-9-journal/' | relative_url }}) |
 
 ## Current learning focus
