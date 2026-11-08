@@ -24,17 +24,17 @@ unit: "Unit 3: Trigonometric and Polar Functions"
 | Polar-rectangular conversions：双向转换极坐标与直角坐标 | $(\frac{1}{3}, -300^\circ)\to(0.167,0.289)$；$(7,\frac{2\pi}{3})\to(-3.5,6.062)$；$(-7,-21)\to(22.136,251.565^\circ)$；$(4,12)\to(12.649,1.249)$；练习 4/4，Quiz 1 5/5。 | 公式稳定，角度制与弧度制结果均按千分位核对；第三象限逆向转换第一次漏加 $180^\circ$，订正后掌握象限修正。 | 遇到 $x<0$ 的直角坐标转极坐标时，先判断象限，再核对计算器的 $\arctan$ 主值。 |
 | Complex numbers in the polar plane：转换并绘制复数 | $2(\cos70^\circ+i\sin70^\circ)\approx0.7+1.9i$；$4(\cos120^\circ+i\sin120^\circ)\approx-2+3.5i$；$\sqrt{34}\operatorname{cis}(329^\circ)\to(5,-3)$ 与 $\sqrt{10}\operatorname{cis}(162^\circ)\to(-3,1)$；练习 4/4。 | 已把复数极坐标与普通极坐标转换联系起来，理解 $\mathrm{Re}$ 与 $\mathrm{Im}$ 轴，四舍五入精度控制良好。 | 预习复数乘法与棣莫弗定理（De Moivre's Theorem）。 |
 | Polar graphs & restricted domains：分析极坐标曲线及截断定义域 | 确定 $h(\theta)=-\sin(4\theta+\frac{\pi}{2})$ 的定义域 $[\pi,\frac{7\pi}{4}]$；$1-\cos\theta$ 的半支定义域 $[0,\pi]$；匹配 $2\sin\theta-5$ 在 $[0,\frac{7\pi}{6}]$ 的轨迹及 $\cos(4\theta-\pi)$ 的 8 瓣玫瑰线；练习 4/4。 | 能通过起点、终点与负半径映射追踪轨迹；第一次在玫瑰线起点被 $r=-1$ 误导，现已纠正。 | 自己画一段截断玫瑰线，不看选项独立反推 $[\theta_{\min},\theta_{\max}]$。 |
-| Rate of change & distance behavior：判断单调性并计算 AROC | 判断 $g(\theta)=3\cos(\frac12\theta)+7$ 在 $[2\pi,4\pi]$ 为 positive & increasing；计算平均变化率 0 与 0.11；用线性估算求 $b(6)\approx0.15$；练习 4/4。 | 已区分 $r$ 的数值增减与点到原点距离 $|r|$ 的增减。 | 不看提示解释当 $r<0$ 且 $r$ 递增时，为何 $|r|$ 反而减小。 |
+| Rate of change & distance behavior：判断单调性并计算 AROC | 判断 $g(\theta)=3\cos(\frac12\theta)+7$ 在 $[2\pi,4\pi]$ 为 positive & increasing；计算平均变化率 0 与 0.11；用线性估算求 $b(6)\approx0.15$；练习 4/4。 | 已区分 $r$ 的数值增减与点到原点距离 $\lvert r\rvert$ 的增减。 | 不看提示解释当 $r<0$ 且 $r$ 递增时，为何 $\lvert r\rvert$ 反而减小。 |
 | Quiz 2 & Unit 3 Test：综合检查 | Quiz 2 首轮 4/5（80%）；纠正玫瑰线截断域起点后，第二轮 5/5（100%）。Quiz 1 5/5。 | Quiz 1 与 Quiz 2 均达到 100%；Unit 3 Test 尚未开始，不能据此宣称整个单元测试已通过。 | 整理错题条件反射清单，完成 Unit 3 综合测试（Unit 3 Test）。 |
 
-目前能够解释极坐标 $(r,\theta)$ 的几何意义与等价表示；用 $x=r\cos\theta$、$y=r\sin\theta$ 连接极坐标、直角坐标和复数；用特征角追踪玫瑰线、心脏线与负半径蚶线；并结合平均变化率、单调性与 $|r|$ 解释距离变化。以上结论有课堂练习和两次 Quiz 的记录支持，但综合迁移能力仍需 Unit 3 Test 验证。
+目前能够解释极坐标 $(r,\theta)$ 的几何意义与等价表示；用 $x=r\cos\theta$、$y=r\sin\theta$ 连接极坐标、直角坐标和复数；用特征角追踪玫瑰线、心脏线与负半径蚶线；并结合平均变化率、单调性与 $\lvert r\rvert$ 解释距离变化。以上结论有课堂练习和两次 Quiz 的记录支持，但综合迁移能力仍需 Unit 3 Test 验证。
 
 ## Key knowledge and vocabulary
 
 | Concept or term | What I understand now | Example or connection |
 | --- | --- | --- |
 | Polar coordinates $(r,\theta)$ | $\theta$ 是从极轴（正 $x$ 轴）出发的有向角，$r$ 是从原点沿终边的有向距离。 | $(1,\frac{5\pi}{6})$ 对应从正 $x$ 轴逆时针旋转 $\frac{5\pi}{6}$，在第二象限距原点 1 单位。 |
-| Negative radius ($r<0$) | 当 $r<0$ 时，点位于 $\theta$ 终边的反向延长线（$\theta+180^\circ$ 或 $\theta+\pi$），距原点 $|r|$。 | $(-5,30^\circ)$ 实际落在 $210^\circ$ 射线上。 |
+| Negative radius ($r<0$) | 当 $r<0$ 时，点位于 $\theta$ 终边的反向延长线（$\theta+180^\circ$ 或 $\theta+\pi$），距原点 $\lvert r\rvert$。 | $(-5,30^\circ)$ 实际落在 $210^\circ$ 射线上。 |
 | Equivalent polar representations | 同一点有无穷多种写法：保持 $r$ 不变并加减一整圈，或取反 $r$ 并让角度相差半圈。 | $(5,210^\circ)$ 等价于 $(-5,750^\circ)$，因为 $750^\circ-2(360^\circ)=30^\circ=210^\circ-180^\circ$。 |
 | Polar-to-rectangular conversion | $x=r\cos\theta$，$y=r\sin\theta$。 | $(7,\frac{2\pi}{3})$ 给出 $x=-3.5$，$y=\frac{7\sqrt3}{2}\approx6.062$。 |
 | Rectangular-to-polar conversion | $r=\sqrt{x^2+y^2}$，$\arctan(y/x)$ 给出参考角或主值，须按象限修正；使用 $\operatorname{atan2}(y,x)$ 可直接处理象限。 | $(-7,-21)$ 在第三象限，$r=\sqrt{490}\approx22.136$，$\theta=180^\circ+\arctan(3)\approx251.565^\circ$。 |
@@ -153,7 +153,7 @@ $$\theta=180^\circ+\arctan\left(\frac{-21}{-7}\right)=180^\circ+71.565^\circ=251
    - $\theta=\frac{\pi}{2}\implies r=-3$，穿过负纵轴 $(0,-3)$。
    - $\theta=\pi\implies r=-5$，穿过正横轴 $(5,0)$。
    - $\theta=\frac{7\pi}{6}\implies r=-6$，沿 $\frac{7\pi}{6}$ 的反方向终止于第一象限的 $\frac{\pi}{6}$ 射线距离 6 处（选项 B）。
-3. 完整玫瑰线：$g(\theta)=\cos(4\theta-\pi)=-\cos(4\theta)$，共有 $2\times4=8$ 个花瓣。当 $\theta$ 为 $\frac{\pi}{4}$ 的整数倍时，$|r|=1$，花瓣分布在坐标轴与 $45^\circ$ 对角线上（选项 A）。
+3. 完整玫瑰线：$g(\theta)=\cos(4\theta-\pi)=-\cos(4\theta)$，共有 $2\times4=8$ 个花瓣。当 $\theta$ 为 $\frac{\pi}{4}$ 的整数倍时，$\lvert r\rvert=1$，花瓣分布在坐标轴与 $45^\circ$ 对角线上（选项 A）。
 4. 半支心脏线：$h(\theta)=1-\cos\theta$ 从原点 $(0,0)$ 出发（$\theta=0$），经过 $(1,\frac{\pi}{2})$，到负横轴距离 2 处停止（$\theta=\pi,r=2$），定义域为 $0\le\theta\le\pi$。
 
 #### reflection
@@ -171,7 +171,7 @@ $$\theta=180^\circ+\arctan\left(\frac{-21}{-7}\right)=180^\circ+71.565^\circ=251
 1. 极径正负与距离单调性：对于 $g(\theta)=3\cos(\frac12\theta)+7$，在 $2\pi\le\theta\le4\pi$ 上，
    - 因为 $\cos(\frac12\theta)\ge-1$，所以 $r\ge3(-1)+7=4>0$，$r$ 恒为正（positive）。
    - 当 $\theta\in[2\pi,4\pi]$ 时，内部角 $\frac12\theta\in[\pi,2\pi]$。余弦函数在 $[\pi,2\pi]$ 从 $-1$ 单调递增到 $1$，所以 $r$ 从 4 递增到 10。
-   - 第一个下拉框选择组合项 positive & increasing，距离 $|r|$ 也是 increasing。
+   - 第一个下拉框选择组合项 positive & increasing，距离 $\lvert r\rvert$ 也是 increasing。
 2. 平均变化率（AROC）：
    - 对 $f(\theta)=-\cos(\frac43(\theta+2\pi))$ 在 $[-\frac{3\pi}{2},0]$ 上，$f(0)=-\cos(\frac{8\pi}{3})=\frac12$，$f(-\frac{3\pi}{2})=-\cos(\frac{2\pi}{3})=\frac12$，所以 AROC = 0。
    - 对 $h(\theta)=\sin(3\theta)+8$ 在 $[\frac{7\pi}{6},4\pi]$ 上，$h(4\pi)=8$，$h(\frac{7\pi}{6})=\sin(\frac{7\pi}{2})+8=7$，故：
@@ -196,7 +196,7 @@ Quiz 2 第一轮因玫瑰线起点误判得 4/5（80%）；复习负半径映射
 
 - 不借助选项提示，将第三、第四象限的直角坐标点独立转换为弧度制极角 $\theta\in[0,2\pi)$，特别注意 $\arctan$ 主值与象限修正。
 - 面对 $r=-\cos(n\theta)$ 或 $r=a\sin\theta-b$（$b>a$）一类常出现负半径的函数时，先列特征角对应的 $(r,\theta)$ 及其直角坐标 $(x,y)$，再判断图像及受限定义域。
-- 区分“$r=g(\theta)$ is increasing”和“the distance to the origin $|r|$ is increasing”：$r$ 从 $-5$ 变到 $-2$ 虽然递增，但距离从 5 减到 2。
+- 区分“$r=g(\theta)$ is increasing”和“the distance to the origin $\lvert r\rvert$ is increasing”：$r$ 从 $-5$ 变到 $-2$ 虽然递增，但距离从 5 减到 2。
 - 离开提示独立反推截断玫瑰线的角度区间，并用端点代回检验。
 - 使用复数乘法与棣莫弗定理进一步迁移本单元的复数极坐标知识。
 - Quiz 1 和 Quiz 2 已分别达到 5/5，仍需完成 Unit 3 Test，检查限时条件下复数、坐标转换与图像分析之间的综合切换；不要将 Quiz 重做成功等同于 Unit Test 通过。
