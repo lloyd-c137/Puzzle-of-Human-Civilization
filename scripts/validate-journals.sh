@@ -17,6 +17,7 @@ unit_files=(
   "Bio/Biology Units 1 and 4 Learning Journal.md"
   "Phy/Physics Chapter 3 Learning Journal.md"
   "Math/Statistics Units 3, 6, and 7 Learning Journal.md"
+  "Math/Trigonometric and Polar Functions Unit 3 Learning Journal.md"
 )
 
 learning_files=(
