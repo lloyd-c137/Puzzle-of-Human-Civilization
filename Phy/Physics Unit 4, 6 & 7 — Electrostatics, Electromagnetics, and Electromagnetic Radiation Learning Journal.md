@@ -43,7 +43,7 @@ unit: "Physics Units 4, 6 & 7: Electrostatics, Electromagnetics, and Electromagn
 ### Learning record — 2026-11-24 — Unit 4 Lesson 1: Coulomb's law ratios, calculation & force direction
 
 #### question
-库仑定律算比例和数值的时候老容易漏掉平方：(1) 如果一个点电荷的电量加倍、两个电荷之间的距离也加倍，库仑力变成原来的多少？(2) 两个氢原子核（质子）的电荷均为 $1.602 \times 10^{-19}\text{ C}$，相距 $2.23 \times 10^{-11}\text{ m}$，它们之间的库仑力怎么算？(3) 两个带正电的原子核相互靠近时，库仑力是吸引力还是排斥力，力的方向往哪指？
+库仑定律算比例老容易漏掉平方，如果一个点电荷电量加倍、两个电荷距离也加倍，库仑力不是刚好抵消不变吗？还有这题两个氢原子核电荷都是 $1.602 	imes 10^{-19}	ext{ C}$，距离 $2.23 	imes 10^{-11}	ext{ m}$，算出来力有多大，靠近的时候是排斥还是吸引、力往哪边指？
 
 #### respond
 **初始思路：** 做第一问比例题时，我一开始容易直接把“电量 $\times 2$”和“距离 $\times 2$”互相抵消，误以为库仑力不变，忘了距离在分母的平方项里。
@@ -67,7 +67,7 @@ $$F = \frac{(8.99 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2)(1.602 \times 1
 ### Learning record — 2026-11-24 — Unit 4 Lesson 2: Static electricity, electron transfer & induction
 
 #### question
-玻璃棒和聚酯材料摩擦后，玻璃棒带正电、聚酯材料带负电，电子到底是从哪种材料转移到哪种材料？为什么带电物体能吸起原本不带电的中性金属导体小碎屑？还有当一个物体的电子数多于、少于或等于质子数时分别带什么电？
+玻璃棒和聚酯材料摩擦后玻璃棒带正电、聚酯带负电，是电子从玻璃棒跑到聚酯上了吗？那为什么带电物体还能把旁边原本不带电的中性小金属块吸过来，还有电子数比质子数多、少或者一样多时分别带什么电？
 
 #### respond
 **解答过程：**
@@ -86,7 +86,7 @@ $$F = \frac{(8.99 \times 10^9\text{ N}\cdot\text{m}^2/\text{C}^2)(1.602 \times 1
 ### Learning record — 2026-11-25 — Unit 6 Lesson 1: Voltage, current calculation & electron flow direction
 
 #### question
-电压到底描述电路里两个位置之间的什么差异，为什么它能推动电流？如果 $4\text{ s}$ 内有 $12\text{ C}$ 电荷通过导线横截面，平均电流是多少？金属导线里自由电子运动的方向和我们平时画电路图用的 conventional current 方向是一致的吗？
+电压到底说的是电路里两个点之间的什么差异，为什么有电压就能推动电流？算一题：4 秒内有 12 C 电荷穿过导线横截面，平均电流是多大，还有导线里自由电子跑的方向和咱们标电流用的 conventional current 方向是不是反着的？
 
 #### respond
 **解答过程：**
@@ -105,7 +105,7 @@ $$I = \frac{\Delta Q}{\Delta t} = \frac{12\text{ C}}{4\text{ s}} = \mathbf{3\tex
 ### Learning record — 2026-11-25 — Unit 6 Lesson 2–3: Magnetic fields of straight wires & current-carrying coils
 
 #### question
-右手定则总容易用混：(1) 竖直导线中的电流向上，用右手拇指规则判断导线右侧的磁场方向是什么？(2) 电流增大为原来的 $3$ 倍、距离不变时磁场强度怎么变？距离导线 $r$ 和 $2r$ 处哪一点磁场更强？(3) 换成通电螺线管线圈时，怎么用右手规则判断 N 极和 S 极？保持电流和半径不变、增加匝数磁场怎么变？把线圈电流方向反过来两端磁极又会怎么变？
+右手定则老比划乱：一根竖直导线电流向上，导线右边的磁场是朝里还是朝外？电流变成 3 倍、或者离导线距离从 r 变成 2r 磁场强弱怎么变？要是换成通电线圈的话，怎么用右手定则看哪头是 N 极哪头是 S 极，增加匝数或者把电流反过来又会怎样？
 
 #### respond
 **解答过程：**
@@ -125,7 +125,7 @@ $$I = \frac{\Delta Q}{\Delta t} = \frac{12\text{ C}}{4\text{ s}} = \mathbf{3\tex
 ### Learning record — 2026-11-26 — Unit 6 Lesson 4: Electric motors, magnetic force & torque
 
 #### question
-把一段通有电流的导线放进外部磁场里，为什么会受到力的作用？电动机工作时把什么能量转化成了什么能量？如果保持外部磁场和线圈尺寸不变，增大线圈里的电流，电动机产生的转矩（Torque）会怎么变化？
+通了电的导线放进外部磁场里为什么会受力？电动机工作时是把什么能变成什么能，如果其他条件都不变，把线圈里的电流调大，电动机的转矩会怎么变？
 
 #### respond
 **解答过程：**
@@ -141,7 +141,7 @@ $$I = \frac{\Delta Q}{\Delta t} = \frac{12\text{ C}}{4\text{ s}} = \mathbf{3\tex
 ### Learning record — 2026-11-26 — Unit 6 Lesson 5–6: Electromagnetic induction, Lenz's law & generators
 
 #### question
-(1) 把条形磁铁的 N 极推入闭合线圈时，为什么会产生感应电流？根据楞次定律（Lenz's law），感应电流的磁场怎么抵抗这个变化？如果磁铁推入速度加快，感应电动势怎么变？如果线圈是断路的，还会有持续电流吗？(2) 发电机把什么能量转化成什么能量，怎么用右手发电机定则判断电流方向，AC 发电机和 DC 发电机的输出以及整流装置有什么区别？
+把条形磁铁的 N 极插进闭合线圈时为什么会有感应电流，Lenz's law 说感应电流的磁场怎么抵抗这个变化，要是磁铁插得更快或者线圈干脆是断路的会怎么样？顺便问下发电机是把什么能转化成什么能，右手发电机定则怎么比划，AC 和 DC 发电机输出差在哪、整流装置起什么作用？
 
 #### respond
 **解答过程：**
@@ -164,7 +164,7 @@ $$I = \frac{\Delta Q}{\Delta t} = \frac{12\text{ C}}{4\text{ s}} = \mathbf{3\tex
 ### Learning record — 2026-11-27 — Unit 7 Lesson 1–2: EM spectrum, wave speed & wave behaviors
 
 #### question
-(1) 把 radio waves、microwaves、visible light、X-rays、gamma rays 按波长从长到短排列；在真空中速度相同时频率增加波长怎么变；频率高于可见光、低于 gamma rays 的可能是什么波？(2) 电磁波速度为 $3.00 \times 10^8\text{ m/s}$、频率为 $6.00 \times 10^{14}\text{ Hz}$ 时波长是多少？光从空气进入玻璃时速度、波长和频率怎么变？为什么狭缝越窄衍射越明显，constructive interference 和 destructive interference 有什么区别？
+帮我捋一下电磁波谱：radio waves、microwaves、visible light、X-rays、gamma rays 按波长从长到短怎么排，真空中频率变大波长怎么变，频率比可见光高但比 gamma rays 低的是哪类波？另外算一题：波速 $3.00 	imes 10^8	ext{ m/s}$、频率 $6.00 	imes 10^{14}	ext{ Hz}$ 波长是多少，光从空气射进玻璃速度、波长、频率哪几个会变，还有为什么缝越窄衍射越明显、相长干涉和相消干涉区别在哪？
 
 #### respond
 **解答过程：**
@@ -196,7 +196,7 @@ $$\lambda = \frac{c}{f} = \frac{3.00 \times 10^8\text{ m/s}}{6.00 \times 10^{14}
 ### Learning record — 2026-11-28 — Unit 7 Lesson 3: Particle behaviors of EM radiation & photoelectric effect
 
 #### question
-根据 $E = hf$，频率更高的光子具有什么样的能量？如果入射光频率低于金属的阈值频率（Threshold frequency），拼命增加光强（让光变得非常亮）能不能打出光电子，为什么？还有光电效应（Photoelectric effect）和光伏效应（Photovoltaic effect）在能量转化和实际用途上有什么区别？
+按 $E = hf$ 算频率越高的光子能量越大，那如果入射光频率比金属的 threshold frequency 还低，我把光调得超级亮（加大光强）能不能把光电子打出来？还有光电效应（photoelectric effect）和太阳能电池用的 photovoltaic effect 在能量转化和用途上到底有啥区别？
 
 #### respond
 **初始思路：** 我以前用经典波动直觉想问题，曾误以为只要把光开得足够亮（增加光强），能量慢慢积累总能把电子打出来；后来通过光子模型才彻底纠正了这个误区。
@@ -216,7 +216,7 @@ $$\lambda = \frac{c}{f} = \frac{3.00 \times 10^8\text{ m/s}}{6.00 \times 10^{14}
 ### Learning record — 2026-11-29 — Unit 7 Lesson 4: Blackbody radiation & the greenhouse effect
 
 #### question
-黑体辐射曲线的峰值波长和物体温度有什么关系，温度更高的恒星辐射峰值往长波还是短波方向移动？另外地球的温室效应（Greenhouse effect）是怎么让地表保持较高温度的，大气层对红外辐射（IR）的吸收和臭氧层对紫外线（UV）的吸收有什么区别？
+黑体辐射曲线的峰值波长跟物体温度是什么关系，温度更高的恒星峰值波长会往长波还是短波方向移？还有温室效应是怎么把地球表面捂热的，答题的时候怎么把温室气体吸收红外辐射和臭氧层吸收紫外线区分清楚？
 
 #### respond
 **解答过程：**
